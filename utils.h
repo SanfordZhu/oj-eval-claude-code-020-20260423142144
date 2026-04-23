@@ -19,7 +19,7 @@
             if (!cont) exit(-1);                                         \
         } else {                                                         \
             printf(".");                                                 \
-            fflush(stdout);                                              \
+            /* fflush removed for performance */                                              \
             tCnt++;                                                      \
         }                                                                \
     } while (0)
