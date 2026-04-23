@@ -4,6 +4,9 @@
 
 #include "buddy.h"
 #include "utils.h"
+#include <stdint.h>
+#undef PTR_ERR
+#define PTR_ERR(x) ((long)(intptr_t)(x))
 int fake_mode = 0;
 int cont = 0;
 
